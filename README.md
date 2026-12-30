@@ -1,1 +1,1 @@
-Sillon s'appelle maintenant **Tourneciel** : https://app.tourneciel.workers.dev/
+Sillon s'appelle maintenant **Tourneciel** : https://tourneciel.app/
